@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/hamza-nasser-3a35a8246/) | [Telegram](https://t.me/CoMManDOX07) | Discord `commandooo7` | [Code4rena](https://code4rena.com/@CoMMaNDO) | HackenProof `CoMManDOO`
 
-| 14 | 21 | 1 High, 6 Medium | Ethereum Foundation |
+| 14 | 28 | 1 High, 6 Medium | Ethereum Foundation |
 |:---:|:---:|:---:|:---:|
 | rewarded bounties | valid reports on clients, VMs and compilers | [Code4rena](https://code4rena.com/@CoMMaNDO), 8 contests | [bug bounty leaderboard](https://github.com/ethereum/ethereum-org-website/pull/19745) |
 
@@ -19,7 +19,7 @@ Open to protocol security, security research and smart contract audit roles.
   <img src="./assets/collection-light.svg" width="100%" alt="Bug collection, 28 specimens by layer. Smart contracts: Reflector V3 H-01, M-01 and M-04, Ekubo M-01, Swafe M-02, Chainlink Medium, Injective Medium. Virtual machine and node core: TON, 12 rewarded. Execution client: Erigon, 5 valid, 2 rewarded. Compiler: Vyper, 2 valid. Consensus clients: Teku and Prysm, 2 valid.">
 </picture>
 
-28 bugs, pinned to the layer where I found them.
+28 of my 35 reports and findings, pinned to the layer where I found them.
 
 ## Bug bounties
 
@@ -29,7 +29,10 @@ Open to protocol security, security research and smart contract audit roles.
 | Ethereum Foundation | [Erigon](./responsible-disclosures/ethereum/README.md) | 5, 2 rewarded | execution client, Go |
 | Ethereum Foundation | [Vyper](./responsible-disclosures/ethereum/README.md) | 2 | smart contract compiler, Python |
 | Ethereum Foundation | [Teku](./responsible-disclosures/ethereum/README.md) | 1 | consensus client, Java |
-| Ethereum Foundation | [Prysm](./responsible-disclosures/ethereum/README.md) | 1 | consensus client, Go |
+| Ethereum Foundation | [Prysm](./responsible-disclosures/ethereum/README.md) | 4 | consensus client, Go |
+| Ethereum Foundation | [Lighthouse](./responsible-disclosures/ethereum/README.md) | 2 | consensus client, Rust |
+| Ethereum Foundation | [Nimbus](./responsible-disclosures/ethereum/README.md) | 1 | consensus client, Nim |
+| Ethereum Foundation | [Besu](./responsible-disclosures/ethereum/README.md) | 1 | execution client, Java |
 | HackenProof | [Aptos Network](./hackenproof/README.md) | 3, not in the totals above | Layer 1 blockchain |
 
 Details stay private until each program allows publication.
